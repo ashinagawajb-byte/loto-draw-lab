@@ -1,0 +1,95 @@
+{
+  "lottery": "LOTO7",
+  "round": 706,
+  "draw_date_jst": "2026-12-04",
+  "trained_through": 705,
+  "created_at": "2026-11-29T20:58:36.942070+09:00",
+  "model": "incremental-seed-v1",
+  "candidates": [
+    {
+      "method": "last_mean",
+      "seed": 2126286960,
+      "numbers": [
+        9,
+        16,
+        17,
+        22,
+        25,
+        33,
+        36
+      ],
+      "bonus": [
+        27,
+        28
+      ]
+    },
+    {
+      "method": "median_delta",
+      "seed": 2120787928,
+      "numbers": [
+        2,
+        5,
+        16,
+        21,
+        28,
+        34,
+        35
+      ],
+      "bonus": [
+        4,
+        10
+      ]
+    },
+    {
+      "method": "recent_median",
+      "seed": 2161084289,
+      "numbers": [
+        9,
+        12,
+        13,
+        20,
+        26,
+        28,
+        33
+      ],
+      "bonus": [
+        16,
+        24
+      ]
+    },
+    {
+      "method": "mean_8",
+      "seed": 2156480801,
+      "numbers": [
+        1,
+        6,
+        7,
+        9,
+        17,
+        18,
+        34
+      ],
+      "bonus": [
+        30,
+        37
+      ]
+    },
+    {
+      "method": "hash_control",
+      "seed": 1352551021,
+      "numbers": [
+        5,
+        14,
+        15,
+        21,
+        28,
+        29,
+        33
+      ],
+      "bonus": [
+        18,
+        32
+      ]
+    }
+  ]
+}
